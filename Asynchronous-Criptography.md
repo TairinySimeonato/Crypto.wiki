@@ -1,0 +1,1 @@
+https://searchsecurity.techtarget.com/definition/asymmetric-cryptography
