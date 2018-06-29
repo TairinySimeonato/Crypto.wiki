@@ -47,6 +47,8 @@ The key's randomart image is:
 
 ```
 
+So now, we have the public and secret keys stored at the.ssh folder in our computer. 
+
 
 # Example of a public key
 
@@ -73,5 +75,8 @@ AkKbz16uUAvvse/bGu1jawswUFTxcxMIqOZSiLucAn0QCBsjR3A=
 
 
 # Resources
+
+* 
 * https://en.wikipedia.org/wiki/Public-key_cryptography#Examples
 * https://searchsecurity.techtarget.com/definition/asymmetric-cryptography
+* https://confluence.atlassian.com/bitbucketserver/creating-ssh-keys-776639788.html
