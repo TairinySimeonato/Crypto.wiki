@@ -1,1 +1,5 @@
-Welcome to the Crypto wiki!
+Asynchronous Criptography
+Synchronous Criptography
+XoR
+Rot13
+Base64
