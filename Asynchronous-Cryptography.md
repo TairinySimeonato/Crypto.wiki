@@ -76,7 +76,7 @@ AkKbz16uUAvvse/bGu1jawswUFTxcxMIqOZSiLucAn0QCBsjR3A=
 
 # Resources
 
-* 
+* https://bjo rnjohansen.no/encrypt-file-using-ssh-key
 * https://en.wikipedia.org/wiki/Public-key_cryptography#Examples
 * https://searchsecurity.techtarget.com/definition/asymmetric-cryptography
 * https://confluence.atlassian.com/bitbucketserver/creating-ssh-keys-776639788.html
