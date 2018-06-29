@@ -18,10 +18,33 @@
 
 # Generating a SSH key
 
-Open a terminal on your local computer and enter the following:
+Open a terminal on your computer and enter the following:
 
 ```
-ssh-keygen -t rsa -C "your_email@example.com"
+ssh-keygen -t rsa -C "email_here@example.com"
+```
+
+Then, you will see:
+
+```
+Generating public/private rsa key pair.
+Enter file in which to save the key (/home/mycomputer/.ssh/id_rsa): 
+Enter passphrase (empty for no passphrase): 
+Enter same passphrase again: 
+Your identification has been saved in /home/mycomputer/.ssh/id_rsa.
+Your public key has been saved in /home/mycomputer/.ssh/id_rsa.pub.
+The key fingerprint is:
+SHA256:<characteres here> email_here@example.com
+The key's randomart image is:
++---[RSA 2048]----+
+|      .o*        |
+|       *    .    |
+|      ++   +   . |
+|       ***    = .|
+|o+ .+* *  ..o.*.=|
+|o+.**.* +o  .* +=|
++----[SHA256]-----+
+
 ```
 
 
