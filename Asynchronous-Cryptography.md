@@ -16,6 +16,13 @@
 
 * SSH protocol uses this type of encryption.
 
+# Generating a SSH key
+
+Open a terminal on your local computer and enter the following:
+
+```
+ssh-keygen -t rsa -C "your_email@example.com"
+```
 
 
 # Example of a public key
