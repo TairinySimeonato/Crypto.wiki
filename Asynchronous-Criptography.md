@@ -1,4 +1,4 @@
-#Asynchronous Encryption: Public/Private Keys
+# Asynchronous Encryption: Public/Private Keys
 
 * In this type of encryption, we use PRIVATE and PUBLIC keys that can encrypt and decrypt information. 
 
