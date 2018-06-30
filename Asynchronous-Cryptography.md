@@ -1,12 +1,12 @@
 # Asynchronous Encryption: Public/Private Keys
 
-* In this type of encryption, we use PRIVATE and PUBLIC keys that can encrypt and decrypt information. 
+* In this type of encryption, we us PUBLIC and PRIVATE keys t0 encrypt and decrypt information. 
 
 * The keys are formed by a large sequence of characters, however they are not identical (that's why it is called asynchronous or asymmetric encryption). 
 
 * The pair contain a key that can be shared with anyone (public key) and a secret or private key value. 
 
-* Any of the keys can be used to encrypt data and the remaining one can be use to decrypt. 
+* Public key is used to encrypt data and the private key is used to decrypt. 
 
 * It is largely used to establish a secure connection over an insecure network or to validate a digital signature.
 
